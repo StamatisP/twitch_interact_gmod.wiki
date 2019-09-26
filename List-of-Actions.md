@@ -31,3 +31,4 @@
 * Raining Bombs: Grenades are spawned on every player every second.
 * Crab Infestation: Random headcrabs are spawned around every player
 * Who's Who?: Everyone is respawned, and must find their body within a certain amount of time or else they die.
+* it is a mystery: it is a mystery
