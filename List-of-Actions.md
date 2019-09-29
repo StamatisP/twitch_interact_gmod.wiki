@@ -32,3 +32,7 @@
 * Crab Infestation: Random headcrabs are spawned around every player
 * Who's Who?: Everyone is respawned, and must find their body within a certain amount of time or else they die.
 * it is a mystery: it is a mystery
+* Earthquake
+* Instakill
+* Kamikaze: One person becomes the Kamikaze and must kill a certain amount of people to be respawned.
+* MOBA Mode: Top down action.
