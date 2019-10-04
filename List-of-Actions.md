@@ -36,3 +36,10 @@
 * Instakill
 * Kamikaze: One person becomes the Kamikaze and must kill a certain amount of people to be respawned.
 * MOBA Mode: Top down action.
+* Tank Controls: Travel back to 1996 to relive the best control scheme.
+* Random Sensitivity
+* Random Overlay
+* Random Texturize
+* Nearsightedness: You lost your glasses.
+* 3D Mode: Put on your glasses!
+* Mega Bloom: Graphics in 2013
