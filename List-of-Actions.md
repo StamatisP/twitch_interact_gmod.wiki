@@ -15,7 +15,7 @@
 * Mega Slap: Throws all players in the air violently.
 * The Floor is Ice: You slide around on the ground.
 * Silent Hill: Low visibility.
-* Swap Positions: Everyone's positions are swapped with another person.
+* Swap Positions: Everyone's positions are swapped with another person. (Multiplayer)
 * Time Skip: Everyone is brought back to their positions 15 seconds ago.
 * Upside-Down Cameras
 * Bomberman: Flaming barrels are spawned on every player.
@@ -33,9 +33,11 @@
 * Who's Who?: Everyone is respawned, and must find their body within a certain amount of time or else they die. (Multiplayer)
 * it is a mystery: it is a mystery (you spin in a circle)
 * Earthquake
-* Instakill: All entities take 0.01 damage to kill, including you. Don't fall.
 * Kamikaze: One person becomes the Kamikaze and must kill a certain amount of people to be respawned. (Multiplayer)
 * MOBA Mode: Top down action.
+* Instakill: All entities take 0.01 damage to kill, including you. Don't fall.
+* Revive Everyone: (Multiplayer)
+* Boss Mode: One or two players are chosen as The Boss, and everyone else must kill them. (Multiplayer)
 * Tank Controls: No mouse camera moving. Only A / D.
 * Random Sensitivity
 * Random Overlay
@@ -49,7 +51,6 @@
 * Prop Hunt: Everyone's models are changed to props. (Multiplayer)
 * Phoon Mode: You cannot stop bhopping, and speed is easily gained.
 * Chat Boss: A boss 'ghost' is spawned at the origin of the map, and chat (Twitch or in-game) must type "!attack" to kill the boss. Shooting it has no effect. 
-* Boss Mode: One or two players are chosen as The Boss, and everyone else must kill them. (Multiplayer)
 * Single-Player Boss Mode: The Streamer is The Boss for twice the Action Duration time (30-40 seconds)
 * Chonky Players: Everyone's models are stretched. (Multiplayer)
 * Upside Down Players: Everyone is upside down. (Multiplayer)
